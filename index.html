@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEAMPOINGT — Tim Paling Terpercaya di Growtopia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display (for bold italic serif headings) & Inter (for clean UI body text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#0a0905',
+                        cardDark: '#121008',
+                        cardBorder: 'rgba(234, 179, 8, 0.22)',
+                        gold: {
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04',
+                            700: '#a16207',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Background & Subtle Golden Radial Glows */
+        body {
+            background-color: #0a0905;
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+
+        .gold-radial-hero {
+            background: radial-gradient(circle at 50% 25%, rgba(234, 179, 8, 0.14) 0%, rgba(202, 138, 4, 0.05) 35%, transparent 65%);
+        }
+
+        .gold-radial-section {
+            background: radial-gradient(circle at 50% 50%, rgba(234, 179, 8, 0.09) 0%, transparent 65%);
+        }
+
+        .glass-card {
+            background: linear-gradient(180deg, rgba(24, 20, 9, 0.92) 0%, rgba(14, 12, 6, 0.96) 100%);
+            border: 1px solid rgba(250, 204, 21, 0.18);
+            box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(250, 204, 21, 0.12);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(250, 204, 21, 0.35);
+            box-shadow: 0 24px 60px -20px rgba(234, 179, 8, 0.16), inset 0 1px 0 rgba(250, 204, 21, 0.22);
+        }
+
+        .btn-gold {
+            background: linear-gradient(135deg, #facc15 0%, #eab308 60%, #ca8a04 100%);
+            color: #0a0905;
+            box-shadow: 0 8px 25px -5px rgba(234, 179, 8, 0.45);
+            transition: all 0.2s ease;
+        }
+
+        .btn-gold:hover {
+            filter: brightness(1.08);
+            transform: translateY(-1px);
+            box-shadow: 0 12px 30px -5px rgba(250, 204, 21, 0.6);
+        }
+
+        .btn-wa {
+            background: linear-gradient(90deg, #10b981 0%, #22c55e 50%, #16a34a 100%);
+            box-shadow: 0 0 35px rgba(34, 197, 94, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+            transition: all 0.2s ease;
+        }
+
+        .btn-wa:hover {
+            filter: brightness(1.08);
+            transform: translateY(-2px);
+            box-shadow: 0 0 45px rgba(34, 197, 94, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+        }
+
+        /* Poster Neon Text Effect */
+        .poster-text-stroke {
+            text-shadow:
+                0 4px 0 #581c87,
+                0 8px 20px rgba(0, 0, 0, 0.8),
+                0 0 25px rgba(250, 204, 21, 0.4);
+        }
+
+        /* Smooth Fade Transition for Carousel */
+        .event-slide {
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0905;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #42350f;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #eab308;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-400 selection:text-obsidian">
+
+    <!-- ==================== 1. STICKY NAVBAR ==================== -->
+    <header class="sticky top-0 z-50 w-full border-b border-gold-500/15 bg-obsidian/85 backdrop-blur-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
+            <!-- Left: Logo -->
+            <a href="#beranda" class="font-serif text-xl font-black tracking-wide text-gold-400 transition hover:text-gold-300 sm:text-2xl">
+                TEAMPOINGT
+            </a>
+
+            <!-- Center: Desktop Links -->
+            <nav class="hidden items-center gap-7 text-sm font-medium text-neutral-300 md:flex">
+                <a href="#beranda" class="transition hover:text-gold-400">Beranda</a>
+                <a href="#event" class="transition hover:text-gold-400">Event</a>
+                <a href="#aturan" class="transition hover:text-gold-400">Aturan</a>
+                <a href="#kontak" class="transition hover:text-gold-400">Kontak</a>
+            </nav>
+
+            <!-- Right: Seller Pill & ID Badge -->
+            <div class="flex items-center gap-2.5 sm:gap-3">
+                <a href="#seller" class="flex items-center gap-2 rounded-full border border-gold-500/25 bg-cardDark/90 px-3 py-1.5 text-xs font-medium text-neutral-200 transition hover:border-gold-400/60 hover:text-gold-300 sm:px-4">
+                    <span class="flex h-4 w-4 items-center justify-center rounded-full bg-gold-500/20 text-[10px]">💎</span>
+                    <span class="hidden sm:inline">Jual/Beli Bgls?</span>
+                    <span class="sm:hidden">BGL</span>
+                    <span class="text-gold-400">→</span>
+                </a>
+                <div class="rounded-md border border-gold-500/25 bg-cardDark px-2.5 py-1.5 text-xs font-bold tracking-wider text-gold-300">
+                    ID
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Quick Nav -->
+        <nav class="flex items-center justify-center gap-5 border-t border-gold-500/10 py-2 text-xs font-medium text-neutral-300 md:hidden">
+            <a href="#beranda" class="hover:text-gold-400">Beranda</a>
+            <a href="#event" class="hover:text-gold-400">Event</a>
+            <a href="#aturan" class="hover:text-gold-400">Aturan</a>
+            <a href="#kontak" class="hover:text-gold-400">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section id="beranda" class="gold-radial-hero relative px-4 pb-20 pt-14 text-center sm:pt-20">
+        <div class="mx-auto max-w-3xl">
+            <!-- Pulsing Status Badge -->
+            <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-500/10 px-4 py-1.5 text-xs font-semibold text-gold-400">
+                <span class="relative flex h-2 w-2">
+                    <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold-400 opacity-75"></span>
+                    <span class="relative inline-flex h-2 w-2 rounded-full bg-gold-400"></span>
+                </span>
+                Aktif Sekarang
+            </div>
+
+            <!-- Main Display Title -->
+            <h1 class="font-serif text-5xl font-black tracking-tight text-gold-400 drop-shadow-[0_4px_24px_rgba(250,204,21,0.28)] sm:text-6xl md:text-7xl">
+                TEAMPOINGT
+            </h1>
+
+            <!-- Italic Subtitle -->
+            <p class="mt-4 font-serif text-base italic leading-relaxed text-neutral-300 sm:text-lg">
+                Tim paling terpercaya.<br class="sm:hidden">
+                Tim termurah di Growtopia pajak <span class="font-semibold text-gold-300">2.5%</span>
+            </p>
+
+            <!-- Central Highlight Card: DUNIA SAAT INI -->
+            <!-- TIP: Ganti teks di dalam #worldName untuk mengubah nama dunia Growtopia kamu -->
+            <div class="glass-card mx-auto mt-10 max-w-sm rounded-2xl p-6 sm:p-8">
+                <p class="text-[11px] font-bold uppercase tracking-[0.22em] text-neutral-400">
+                    DUNIA SAAT INI
+                </p>
+
+                <div id="worldName" class="mt-3 font-sans text-3xl font-extrabold tracking-widest text-white sm:text-4xl">
+                    POINDAW5
+                </div>
+
+                <p class="mt-3 flex items-center justify-center gap-1.5 text-xs text-neutral-400">
+                    <span class="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-gold-400"></span>
+                    Diperbarui <span id="lastUpdated">10 dtk</span> yang lalu
+                </p>
+
+                <!-- Online Players Pill -->
+                <div class="mt-4 inline-flex items-center gap-2 rounded-full border border-gold-500/25 bg-black/50 px-4 py-1.5 text-xs font-semibold tracking-wide text-neutral-200">
+                    <svg class="h-3.5 w-3.5 text-gold-400" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                    </svg>
+                    <span>WORLD: <strong class="text-white">77</strong> PEMAIN ONLINE</span>
+                </div>
+
+                <!-- Copy World Button -->
+                <div class="mt-5">
+                    <button id="copyWorldBtn" onclick="copyWorldName()" class="inline-flex items-center justify-center gap-2 rounded-lg border border-gold-500/30 bg-gold-500/10 px-4 py-2 text-xs font-semibold text-gold-400 transition hover:bg-gold-500/20 hover:text-gold-300 active:scale-95">
+                        <svg class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                        <span id="copyBtnText">Salin Nama Dunia</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Vibrant Green WhatsApp Channel CTA -->
+            <div class="mt-9">
+                <!-- TIP: Ganti href="#" dengan link Channel WhatsApp kamu -->
+                <a href="https://whatsapp.com/channel/" target="_blank" rel="noopener noreferrer" class="btn-wa inline-flex w-full max-w-xs items-center justify-between rounded-xl px-5 py-3.5 text-left text-white">
+                    <div class="flex items-center gap-3">
+                        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/20">
+                            <svg class="h-5 w-5 fill-white" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+                            </svg>
+                        </div>
+                        <span class="text-sm font-bold leading-tight">Gabung Channel WhatsApp Kami</span>
+                    </div>
+                    <span class="ml-2 text-lg font-bold">→</span>
+                </a>
+                <p class="mt-2.5 text-xs font-medium text-emerald-400">
+                    Butuh bantuan? Nomor kami ada di channel.
+                </p>
+            </div>
+
+            <!-- Two Secondary Action Buttons -->
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+                <a href="#aturan" class="btn-gold rounded-lg px-6 py-2.5 text-sm font-bold">
+                    Lihat Aturan
+                </a>
+                <a href="#kontak" class="rounded-lg border border-gold-500/35 bg-cardDark/80 px-6 py-2.5 text-sm font-semibold text-gold-300 transition hover:border-gold-400 hover:bg-gold-500/10">
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. EVENT SECTION ==================== -->
+    <section id="event" class="gold-radial-section border-t border-gold-500/10 px-4 py-20">
+        <div class="mx-auto max-w-2xl">
+            <!-- Breadcrumb -->
+            <div class="mb-4 text-xs font-bold tracking-wider text-neutral-400">
+                TEAMPOINGT / <span class="text-gold-400">EVENTS</span>
+            </div>
+
+            <!-- Collapsible Claim Info Bar -->
+            <div class="mb-6 overflow-hidden rounded-xl border border-gold-500/20 bg-cardDark">
+                <button onclick="toggleClaimInfo()" class="flex w-full items-center justify-center gap-2 px-4 py-3 text-xs font-semibold text-neutral-200 transition hover:bg-gold-500/5 hover:text-gold-300 sm:text-sm">
+                    <span class="flex h-4 w-4 items-center justify-center rounded-full border border-gold-400/60 text-[10px] text-gold-400">i</span>
+                    <span>Cara klaim hadiah event-mu:</span>
+                    <svg id="claimChevron" class="h-4 w-4 text-gold-400 transition-transform duration-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+<div id="claimDetails" class="hidden border-t border-gold-500/15 bg-black/40 px-5 py-5 text-left text-xs leading-relaxed text-neutral-300 sm:text-sm space-y-3">
+                    <p class="font-bold text-white">
+                        Jangan Lewatkan Kesempatan Mendapatkan Hadiah Tambahan Saat Bermain di TeampoinGT Blackjack (BEJE)! 🔥
+                    </p>
+                    <p>
+                        Jika kamu berkompetisi dalam game PvP Blackjack kami, pastikan kamu selalu aktif mengikuti event eksklusif kami agar tidak melewatkan kesempatan mendapatkan hadiah uang tunai tambahan!
+                    </p>
+                    <p class="font-bold text-gold-400">
+                        Selalu rekam layar (screen record) saat bermain!
+                    </p>
+                    <p>
+                        Jika kamu berhasil mendapatkan 21 Gems di ronde pertama, kamu akan mendapatkan Multiplier tambahan 2x untuk taruhanmu, hingga 150 BGL, dengan hadiah minimal 5 BGL!
+                    </p>
+                    <p>
+                        <strong class="text-white">Contoh:</strong> Bermain dengan taruhan 75 BGL, kamu bisa mendapatkan tambahan kemenangan sebesar 150 BGL, di luar hadiah kemenangan normal dari pertandinganmu!
+                    </p>
+                    <p>
+                        <strong class="text-white">Contoh lain:</strong> Bermain dengan taruhan berapa pun antara 20 DL - 250 DL, kamu mendapatkan hadiah tetap 5 BGL!
+                    </p>
+                    <p class="pt-1 font-bold text-gold-400">
+                        Bagaimana Cara Mengklaim Hadiahmu? Cek petunjuk di bawah ini! 👇
+                    </p>
+                    <ul class="list-disc space-y-2 pl-5">
+                        <li>
+                            Posting rekaman full gameplay kamu di akun TikTok kamu, tanpa potongan dan menampilkan waktu (<code class="rounded bg-gold-500/10 px-1 py-0.5 text-gold-300">/time</code>) yang akurat di dalam game
+                        </li>
+                        <li>
+                            Ketik teks <strong class="text-white">"TEAMPOINGT.COM"</strong> langsung di video Anda sebagai watermark
+                        </li>
+                        <li>
+                            Gunakan <span class="text-gold-300">#Growtopia #Growtopialive #teampoingt</span> dan mention <strong class="text-white">@teampoingt</strong> di deskripsi postingan atau kolom komentar, lalu ketik:<br>
+                            <span class="mt-1 inline-block font-mono text-neutral-200">
+                                WORLD NAME :<br>
+                                OWNER NAME :
+                            </span>
+                        </li>
+                        <li>
+                            Pastikan untuk mengirim pesan pribadi (DM) ke akun TikTok yang sama agar kami dapat dengan mudah melihat videomu. Tunggu 12–24 jam sampai hadiahmu dikirim. Selamat menikmati!
+
+            <!-- Event Carousel Card -->
+            <div class="relative overflow-hidden rounded-2xl border-2 border-gold-500/40 bg-black shadow-[0_0_50px_rgba(234,179,8,0.18)]">
+                <!-- Slide 1: BJ -->
+                <div id="slide-0" class="event-slide relative mx-auto aspect-[9/16] max-h-[520px] overflow-hidden bg-black">
+                    <img src="assets/event-bj.jpeg" alt="Event BJ TeamPoint" class="h-full w-full object-contain">
+                </div>
+
+                <!-- Slide 2: REME / LEME -->
+                <div id="slide-1" class="event-slide relative mx-auto hidden aspect-[9/16] max-h-[520px] overflow-hidden bg-black">
+                    <img src="assets/event-reme.jpeg" alt="Event Reme TeamPoint" class="h-full w-full object-contain">
+                </div>
+            </div>
+
+            <!-- Carousel Controls Bar -->
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-gold-500/20 bg-cardDark p-2.5 sm:px-4">
+                <!-- Filter Pills -->
+                <div class="flex items-center gap-1.5">
+                    <button onclick="filterEvent('ALL', this)" class="event-filter rounded-lg bg-gold-400 px-3 py-1.5 text-[11px] font-bold text-obsidian transition">
+                        SEMUA
+                    </button>
+                    <button onclick="filterEvent('BJ', this)" class="event-filter rounded-lg border border-gold-500/20 bg-black/40 px-3 py-1.5 text-[11px] font-semibold text-neutral-300 transition hover:border-gold-400 hover:text-gold-300">
+                        BJ
+                    </button>
+                    <button onclick="filterEvent('REME', this)" class="event-filter rounded-lg border border-gold-500/20 bg-black/40 px-3 py-1.5 text-[11px] font-semibold text-neutral-300 transition hover:border-gold-400 hover:text-gold-300">
+                        REME / LEME
+                    </button>
+                </div>
+
+                <!-- Counter & Nav Buttons -->
+                <div class="flex items-center gap-2">
+                    <span id="slideCounter" class="mr-1 text-xs font-bold tracking-wider text-neutral-300">
+                        <span class="text-gold-400">01</span> / 02
+                    </span>
+                    <button onclick="prevSlide()" aria-label="Previous" class="flex h-8 w-8 items-center justify-center rounded-lg border border-gold-500/25 bg-black/50 text-gold-300 transition hover:border-gold-400 hover:bg-gold-500/15">
+                        ‹
+                    </button>
+                    <button id="pauseBtn" onclick="toggleAutoPlay()" aria-label="Pause" class="flex h-8 w-8 items-center justify-center rounded-lg border border-gold-500/25 bg-black/50 text-xs text-gold-300 transition hover:border-gold-400 hover:bg-gold-500/15">
+                        ❚❚
+                    </button>
+                    <button onclick="nextSlide()" aria-label="Next" class="flex h-8 w-8 items-center justify-center rounded-lg border border-gold-500/25 bg-black/50 text-gold-300 transition hover:border-gold-400 hover:bg-gold-500/15">
+                        ›
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. ATURAN PERMAINAN SECTION ==================== -->
+    <section id="aturan" class="gold-radial-section border-t border-gold-500/10 px-4 py-20">
+        <div class="mx-auto max-w-5xl">
+            <div class="text-center">
+                <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-gold-400">
+                    PERMAINAN ADIL
+                </p>
+                <h2 class="mt-2 font-serif text-4xl font-black italic text-white sm:text-5xl">
+                    Aturan Permainan
+                </h2>
+                <p class="mx-auto mt-3 max-w-lg text-sm text-neutral-400">
+                    Aturan yang jelas dan transparan untuk memastikan setiap permainan adil bagi semua pemain.
+                </p>
+            </div>
+
+            <!-- Two-Column Rules Grid -->
+            <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+                <!-- Card 1: Beje 2.5% -->
+                <div class="glass-card rounded-2xl p-6 sm:p-8">
+                    <div class="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/30 bg-gold-500/10 text-xl text-gold-400">
+                        ♠️
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <h3 class="font-serif text-2xl font-bold text-white">Beje 2.5%</h3>
+                        <span class="rounded bg-gold-500/20 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-gold-300">BJ</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-sm text-neutral-300">
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Ban Dunia = <strong class="text-gold-400">Tidak Ada Refund</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>DC 3 Menit Sudah Drop = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Taruhan Tidak Sama = <strong class="text-gold-400">Tidak Dihitung</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Dunia Palsu = <strong class="text-gold-400">Tidak Ada Refund</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Pukul Chand Tempat Berbeda = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: Roulette -->
+                <div class="glass-card rounded-2xl p-6 sm:p-8">
+                    <div class="mb-5 flex h-11 w-11 items-center justify-center rounded-xl border border-gold-500/30 bg-gold-500/10 text-xl text-gold-400">
+                        🎡
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <h3 class="font-serif text-2xl font-bold text-white">Roulette</h3>
+                        <span class="rounded bg-gold-500/20 px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-gold-300">RE/LE</span>
+                    </div>
+                    <ul class="mt-5 space-y-3 text-sm text-neutral-300">
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Ban Dunia = <strong class="text-gold-400">Tidak Ada Refund</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>DC 3 Menit Sudah Drop = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Spin Lampu Mati = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Spin Ganda = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Jika Sudah Menang dan DC = <strong class="text-emerald-400">Tetap Menang</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Hoster Pukul Roda Pemain = <strong class="text-gold-400">Otomatis Kalah</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Hancurkan Lampu = <strong class="text-gold-400">Tidak Dihitung</strong></span>
+                        </li>
+                        <li class="flex items-start gap-2.5">
+                            <span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold-400"></span>
+                            <span>Dunia Palsu = <strong class="text-gold-400">Tidak Ada Refund</strong></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. KONTAK SECTION ==================== -->
+    <section id="kontak" class="gold-radial-section border-t border-gold-500/10 px-4 py-20">
+        <div class="mx-auto max-w-2xl text-center">
+            <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-gold-400">
+                HUBUNGI KAMI
+            </p>
+            <h2 class="mt-2 font-serif text-4xl font-black italic text-white sm:text-5xl">
+                Terhubung Dengan Kami
+            </h2>
+            <p class="mx-auto mt-3 max-w-md text-sm text-neutral-400">
+                Ikuti kami di media sosial atau bergabung dengan grup komunitas kami.
+            </p>
+
+            <!-- Top Wide Card: WhatsApp -->
+            <a href="https://wa.me/6285892112876" target="_blank" rel="noopener noreferrer" class="glass-card mt-10 flex items-center justify-center gap-4 rounded-2xl px-6 py-5 transition hover:-translate-y-1">
+                <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-emerald-500/30 bg-emerald-500/15">
+                    <svg class="h-6 w-6 fill-emerald-400" viewBox="0 0 24 24">
+                        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
+                    </svg>
+                </div>
+                <div class="text-left">
+                    <span class="font-serif text-lg font-bold text-white">WhatsApp</span>
+                    <span class="ml-2 text-xs text-neutral-400">Gabung Grup</span>
+                </div>
+            </a>
+
+            <!-- Two-Column Social Cards -->
+            <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@teampoingt" target="_blank" rel="noopener noreferrer" class="glass-card flex flex-col items-center justify-center rounded-2xl p-7 transition hover:-translate-y-1">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl border border-neutral-700 bg-black/80">
+                        <svg class="h-6 w-6 fill-cyan-300" viewBox="0 0 24 24">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 font-serif text-lg font-bold text-white">TikTok</h3>
+                    <p class="mt-1 text-xs text-neutral-400">@teampoingt</p>
+                </a>
+
+                <!-- Instagram (formerly Discord) -->
+                <a href="https://www.instagram.com/teampoingt/" target="_blank" rel="noopener noreferrer" class="glass-card flex flex-col items-center justify-center rounded-2xl p-7 transition hover:-translate-y-1">
+                    <div class="flex h-12 w-12 items-center justify-center rounded-xl border border-pink-500/30 bg-pink-500/15">
+                        <svg class="h-6 w-6 fill-pink-400" viewBox="0 0 24 24">
+                            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="mt-4 font-serif text-lg font-bold text-white">Instagram</h3>
+                    <p class="mt-1 text-xs text-neutral-400">teampoingt</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. JUAL & BELI DL/BGL SECTION ==================== -->
+    <section id="seller" class="px-4 py-16">
+        <div class="glass-card relative mx-auto max-w-3xl overflow-hidden rounded-3xl p-6 sm:p-10">
+            <!-- Watermark "01" -->
+            <div class="pointer-events-none absolute right-6 top-4 font-serif text-7xl font-black text-gold-500/10 sm:text-8xl">
+                01
+            </div>
+
+            <h2 class="relative text-center font-serif text-2xl font-black text-white sm:text-3xl">
+                Jual & Beli DL/BGL
+            </h2>
+
+            <div class="mt-8 flex justify-center">
+                <!-- Seller -->
+                <div class="flex w-full max-w-sm flex-col items-center rounded-2xl border border-gold-500/20 bg-black/45 p-6 text-center transition hover:border-gold-400/50">
+                    <div class="flex h-16 w-16 flex-col items-center justify-center rounded-2xl border border-blue-400/30 bg-gradient-to-br from-blue-600 to-blue-900 shadow-lg">
+                        <span class="text-2xl">💎</span>
+                        <span class="text-[9px] font-black tracking-wider text-white">BGL</span>
+                    </div>
+                    <span class="mt-4 rounded-full bg-gold-500/15 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-gold-400">
+                        LOCKPOIN.GT
+                    </span>
+                    <h3 class="mt-2.5 text-lg font-bold text-white">LOCKPOIN.GT</h3>
+                    <p class="mt-0.5 text-xs font-medium tracking-wider text-neutral-400">LOCKPOINGT.COM</p>
+                    <a href="https://wa.me/628131803056" target="_blank" rel="noopener noreferrer" class="btn-gold mt-5 inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3 text-xs font-extrabold uppercase tracking-wider">
+                        CHAT ADMIN <span>→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. FOOTER ==================== -->
+    <footer class="mt-10 border-t border-gold-500/15 px-4 pb-16 pt-14 text-center">
+        <div class="mx-auto max-w-2xl">
+            <div class="inline-flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-gold-400/40 bg-gradient-to-br from-gold-500/30 to-obsidian text-lg font-black text-gold-300 shadow-lg">
+                    TP
+                </div>
+                <span class="font-serif text-2xl font-black tracking-wide text-gold-400">
+                    TEAMPOINGT
+                </span>
+            </div>
+
+            <p class="mt-3 text-xs font-semibold tracking-wide text-neutral-400">
+                Tim Paling Terpercaya
+            </p>
+
+            <!-- Disclaimer Box -->
+            <div class="mx-auto mt-8 max-w-lg rounded-2xl border border-gold-500/20 bg-cardDark/80 px-6 py-5">
+                <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-gold-400">
+                    DISCLAIMER
+                </p>
+                <p class="mt-2.5 text-xs leading-relaxed text-neutral-400">
+                    Teampoingt adalah operator independen. Tidak berafiliasi, didukung, atau disponsori oleh penerbit video-game manapun. Semua merek dagang dan aset yang dirujuk adalah milik pemiliknya masing-masing.
+                </p>
+            </div>
+
+            <p class="mt-8 text-xs font-semibold text-neutral-300">
+                © 2026 TEAMPOINGT. Semua Hak Dilindungi.
+            </p>
+            <p class="mt-1 text-[11px] text-neutral-500">
+                Nama TEAMPOINGT™, logo, dan semua merek terkait adalah milik eksklusif TEAMPOINGT.
+            </p>
+        </div>
+    </footer>
+
+    <!-- ==================== 8. FLOATING ACTION BUTTON (CHAT PUBLIK) ==================== -->
+    <button onclick="toggleChatModal()" class="btn-gold fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full px-5 py-3 text-xs font-extrabold tracking-wide sm:text-sm">
+        <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+        </svg>
+        Chat Publik
+    </button>
+
+    <!-- Mini Interactive Chat Popup -->
+    <div id="chatModal" class="fixed bottom-20 right-5 z-50 hidden w-[320px] max-w-[90vw] overflow-hidden rounded-2xl border border-gold-500/35 bg-cardDark shadow-2xl">
+        <div class="flex items-center justify-between border-b border-gold-500/20 bg-black/60 px-4 py-3">
+            <div class="flex items-center gap-2">
+                <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                <span class="text-xs font-bold text-gold-300">Chat Publik TEAMPOINGT</span>
+            </div>
+            <button onclick="toggleChatModal()" class="text-sm text-neutral-400 hover:text-white">✕</button>
+        </div>
+        <div id="chatMessages" class="h-56 space-y-2.5 overflow-y-auto p-3.5 text-xs">
+            <div class="rounded-lg border border-gold-500/15 bg-gold-500/10 p-2.5 text-neutral-200">
+                <span class="font-bold text-gold-400">AdminTP:</span> Selamat datang di TEAMPOINGT! Dunia aktif saat ini: <strong>POINDAD1</strong>.
+            </div>
+            <div class="rounded-lg border border-white/5 bg-black/50 p-2.5 text-neutral-300">
+                <span class="font-bold text-sky-400">PlayerGT:</span> Gas bang, event 21GEMS masih buka?
+            </div>
+            <div class="rounded-lg border border-gold-500/15 bg-gold-500/10 p-2.5 text-neutral-200">
+                <span class="font-bold text-gold-400">AdminTP:</span> Masih gas! Langsung masuk world ya.
+            </div>
+        </div>
+        <form onsubmit="sendChatMessage(event)" class="flex items-center gap-2 border-t border-gold-500/20 bg-black/60 p-2.5">
+            <input id="chatInput" type="text" placeholder="Tulis pesan..." class="w-full rounded-lg border border-gold-500/25 bg-cardDark px-3 py-1.5 text-xs text-white placeholder-neutral-500 focus:border-gold-400 focus:outline-none">
+            <button type="submit" class="btn-gold rounded-lg px-3 py-1.5 text-xs font-bold">Kirim</button>
+        </form>
+    </div>
+
+    <!-- Toast Notification for Copy World -->
+    <div id="toast" class="pointer-events-none fixed left-1/2 top-20 z-50 -translate-x-1/2 -translate-y-4 rounded-full border border-gold-400/50 bg-obsidian/95 px-5 py-2 text-xs font-bold text-gold-300 opacity-0 shadow-xl transition-all duration-300">
+        ✓ Nama dunia tersalin!
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // 1. Copy World Name to Clipboard (using safe execCommand fallback)
+        function copyWorldName() {
+            const worldText = document.getElementById('worldName').innerText.trim();
+            const tempInput = document.createElement('textarea');
+            tempInput.value = worldText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showCopyFeedback();
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showCopyFeedback() {
+            const btnText = document.getElementById('copyBtnText');
+            const toast = document.getElementById('toast');
+            btnText.innerText = 'Tersalin!';
+            toast.classList.remove('opacity-0', '-translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+
+            setTimeout(() => {
+                btnText.innerText = 'Salin Nama Dunia';
+                toast.classList.remove('opacity-100', 'translate-y-0');
+                toast.classList.add('opacity-0', '-translate-y-4');
+            }, 2200);
+        }
+
+        // 2. Toggle Claim Instructions
+        function toggleClaimInfo() {
+            const details = document.getElementById('claimDetails');
+            const chevron = document.getElementById('claimChevron');
+            details.classList.toggle('hidden');
+            chevron.classList.toggle('rotate-180');
+        }
+
+        // 3. Event Carousel Logic
+        let currentSlide = 0;
+        const totalSlides = 2;
+        let isAutoPlaying = true;
+        let slideInterval = setInterval(nextSlide, 6000);
+
+        function updateSlideUI() {
+            for (let i = 0; i < totalSlides; i++) {
+                const el = document.getElementById(`slide-${i}`);
+                if (i === currentSlide) {
+                    el.classList.remove('hidden');
+                } else {
+                    el.classList.add('hidden');
+                }
+            }
+            const counter = document.getElementById('slideCounter');
+            counter.innerHTML = `<span class="text-gold-400">0${currentSlide + 1}</span> / 0${totalSlides}`;
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlideUI();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlideUI();
+        }
+
+        function toggleAutoPlay() {
+            const btn = document.getElementById('pauseBtn');
+            if (isAutoPlaying) {
+                clearInterval(slideInterval);
+                isAutoPlaying = false;
+                btn.innerText = '▶';
+            } else {
+                slideInterval = setInterval(nextSlide, 6000);
+                isAutoPlaying = true;
+                btn.innerText = '❚❚';
+            }
+        }
+
+        function filterEvent(type, clickedBtn) {
+            document.querySelectorAll('.event-filter').forEach(btn => {
+                btn.className = 'event-filter rounded-lg border border-gold-500/20 bg-black/40 px-3 py-1.5 text-[11px] font-semibold text-neutral-300 transition hover:border-gold-400 hover:text-gold-300';
+            });
+            clickedBtn.className = 'event-filter rounded-lg bg-gold-400 px-3 py-1.5 text-[11px] font-bold text-obsidian transition';
+
+            if (type === 'BJ') currentSlide = 0;
+            if (type === 'REME') currentSlide = 1;
+            updateSlideUI();
+        }
+
+        // 4. Mini Public Chat Modal
+        function toggleChatModal() {
+            document.getElementById('chatModal').classList.toggle('hidden');
+        }
+
+        function sendChatMessage(e) {
+            e.preventDefault();
+            const input = document.getElementById('chatInput');
+            const text = input.value.trim();
+            if (!text) return;
+
+            const container = document.getElementById('chatMessages');
+            const msg = document.createElement('div');
+            msg.className = 'rounded-lg border border-gold-400/25 bg-gold-400/15 p-2.5 text-neutral-100';
+            msg.innerHTML = `<span class="font-bold text-gold-300">Kamu:</span> ${text.replace(/</g, "&lt;").replace(/>/g, "&gt;")}`;
+            container.appendChild(msg);
+            container.scrollTop = container.scrollHeight;
+            input.value = '';
+        }
+
+        // 5. Subtle Live Timer for "Diperbarui X dtk yang lalu"
+        let seconds = 10;
+        setInterval(() => {
+            seconds = seconds >= 59 ? 5 : seconds + 1;
+            document.getElementById('lastUpdated').innerText = `${seconds} dtk`;
+        }, 1000);
+    </script>
+</body>
+</html>
